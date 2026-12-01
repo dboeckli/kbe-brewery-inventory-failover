@@ -1,5 +1,13 @@
 # kbe-brewery-inventory-failover
 
+[![Maven Build](https://github.com/dboeckli/kbe-brewery-inventory-failover/actions/workflows/maven-build.yml/badge.svg)](https://github.com/dboeckli/kbe-brewery-inventory-failover/actions/workflows/maven-build.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_kbe-brewery-inventory-failover&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=dboeckli_kbe-brewery-inventory-failover)
+[![Coverage](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_kbe-brewery-inventory-failover&metric=coverage)](https://sonarcloud.io/summary/new_code?id=dboeckli_kbe-brewery-inventory-failover)
+[![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_kbe-brewery-inventory-failover&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=dboeckli_kbe-brewery-inventory-failover)
+[![Reliability Rating](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_kbe-brewery-inventory-failover&metric=reliability_rating)](https://sonarcloud.io/summary/new_code?id=dboeckli_kbe-brewery-inventory-failover)
+[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=dboeckli_kbe-brewery-inventory-failover&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=dboeckli_kbe-brewery-inventory-failover)
+
 Spring Boot 4 (4.1.1) / Spring Framework 6 reactive **WebFlux** failover service for the brewery
 inventory microservices (KBE) on **Java 25**. It exposes a functional endpoint
 (`/inventory-failover`, `RouterFunction`/`Handler`) that returns a static `BeerInventoryDto` list
@@ -130,7 +138,7 @@ services, no `compose.yaml`) on port 8083.
 Allow the kit source (GitHub without cloning):
 
 ```powershell
-sbx settings set kit.allowedSources --% "[\"docker.io/\",\"codeberg.org/dboeckli/\"]"
+sbx settings set kit.allowedSources --% "[\"docker.io/\",\"github.com/dboeckli/\",\"codeberg.org/dboeckli/\"]"
 ```
 
 Start a new sandbox:
@@ -151,3 +159,8 @@ Contributions to improve this template are welcome. Please follow the standard G
 3. Commit your changes
 4. Push to the branch
 5. Create a new Pull Request
+
+## Credits
+
+Many thanks to **John Thompson** ([@springframeworkguru](https://github.com/springframeworkguru), [springframework.guru](https://springframework.guru))
+for his excellent Spring Framework / Spring Boot courses on Udemy.
